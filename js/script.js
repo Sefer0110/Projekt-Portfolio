@@ -1,12 +1,30 @@
 
-// Hämta knappen och texten från HTML
-const button = document.querySelector('[data-js-action="toggle-info"]');
-const info = document.querySelector('[data-js-target="extra-info"]');
+// Actions-objekt med sidans funktioner
+const actions = {
+    'toggle-info'(button) {
+        // DATA: läs information från knappen
+        const infoName = button.dataset.info;
 
-// Visa eller dölj texten när knappen klickas
-if (button && info) {
-    button.addEventListener("click", function () {
+        // TARGET: hitta texten
+        const info = document.querySelector(
+            '[data-js-target="' + infoName + '"]'
+        );
+        if (!info) return;
+
+        // Visa eller dölj texten när knappen klickas
         info.hidden = !info.hidden;
         button.setAttribute("aria-expanded", String(!info.hidden));
-    });
-}
+          }
+};
+
+// Gemensam klicklyssnare på hela sidan
+document.addEventListener('click', (event) => {
+
+    const button = event.target.closest('[data-js-action]');
+
+    if (!button) return;
+
+    const actionName = button.dataset.jsAction;
+
+    actions[actionName](button);
+});
