@@ -1,238 +1,193 @@
+/* Hela sidan */
 body {
-  background-color: aliceblue;
-  color: black;
-  font-family: arial, helvetica, sans-serif;
+  margin: 0;
+  background-color: #F7F9FC;
+  color: #1B2A41;
+  font-family: "Open Sans", Arial, sans-serif;
+  line-height: 1.6;
 }
 
+h1,
+h2,
+h3 {
+  font-family: "Montserrat", Arial, sansd-serif;
+  color: #1F3A5F;
+}
+
+h1 {
+  font-size: 40px;
+}
+
+h2 {
+  font-size: 28px;
+}
+
+h3 {
+  font-size: 20px;
+}
+
+/* Header och meny */
 .header {
+  background-color: #1F3A5F;
   padding: 20px;
 }
-.header__nav {
-}
+
 .header__nav-list {
   display: flex;
+  flex-wrap: wrap;
   justify-content: center;
   gap: 10px;
   list-style: none;
   margin: 0;
   padding: 0;
 }
-.header__nav-item {
-}
+
 .header__nav-link {
-  color: black;
+  color: white;
   text-decoration: none;
-  font-family: Arial, Helvetica, sans-serif;
+  padding: 8px 12px;
 }
 
+.header__nav-link:hover {
+  background-color: #F2B33D;
+  color: #1F3A5F;
+}
+
+/* Footer */
 .footer {
-  color: black;
-}
-.footer__text {
-  color: black;
+  background-color: #1F3A5F;
+  padding: 20px;
 }
 
+.footer__text {
+  margin: 0;
+  text-align: center;
+  color: white;
+}
+
+/* Om mig */
 .about {
-  color: black;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
 }
+
 .about__title {
-  color: black;
-  font-family: arial, sans-serif;
-  font-size: 50px;
+  text-align: center;
 }
+
 .about__figure {
+  text-align: center;
 }
+
 .about__image {
   width: 300px;
-  height: auto;
+  height :auto;
   border-radius: 30%;
 }
-.about__caption {
-}
-.about__section {
-}
-.about__subtitle {
-}
-.about__text {
-}
+
 .about__button {
+  background-color: #1F3A5F;
+  color: white;
+  border: none;
+  padding: 10px 20px;
 }
 
+.about__button:hover {
+  background-color: #F2B33D;
+  color: #1F3A5F;
+}
+
+/* Kompetenser */
 .skills {
   max-width: 800px;
   margin: 0 auto;
   padding: 20px;
 }
+
 .skills__title {
   text-align: center;
-  font-size: 36px;
-  margin-bottom: 30px;
 }
 
 .skills__table {
   width: 100%;
   border-collapse: collapse;
 }
+
 .skills__heading,
 .skills__cell {
-  border: 1px solid black;
+  border: 1px solid #1F3A5F;
   padding: 12px;
-  text-align: left;
-}
-.skills__heading {
-  background-color: lightblue;
-}
-.skills__caption {
-}
-.skills__head {
-}
-.skills__row {
-}
-.skills__body {
 }
 
-/*Projektsidan*/
+.skills__heading {
+  background-color: #1F3A5F;
+  color: white;
+}
+
+/* Projekt */
 .projects {
   max-width: 800px;
   margin: 0 auto;
   padding: 20px;
 }
+
 .projects__title {
   text-align: center;
-  font-size: 36px;
-  margin-bottom: 20px;
-}
-
-.projects__intro {
-  text-align: center;
-  margin-bottom: 30px;
-}
-
-.projects__section {
-  margin-bottom: 30px;
-}
-
-.projects__subtitle {
-  font-size: 24px;
-  margin-bottom: 20px;
 }
 
 .projects__item {
   background-color: white;
-  border: 1px solid lightgray;
+  border: 1px solid #1F3A5F;
   border-radius: 10px;
   padding: 20px;
   margin-bottom: 15px;
 }
 
-.projects__item-title {
-  font-size: 20px;
-  margin-top: 0;
-}
-
-.projects__text {
-  line-height: 1.6;
-}
-
 .projects__link {
-  display: inline-block;
-  background-color: lightblue;
-  color: black;
-  padding: 12px 20px;
-  border-radius: 5px;
+  background-color: #1F3A5F;
+  color: white;
+  padding: 10px 20px;
   text-decoration: none;
 }
 
 .projects__link:hover {
-  background-color: skyblue;
+  background-color: #F2B33D;
+  color: #1F3A5F;
 }
 
-/* Education (utbildning.html) */
+/* Utbildning */
 .education {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
 }
+
 .education__title {
-}
-.education__section {
-}
-.education__heading {
-}
-.education__text {
-}
-.education__list {
-}
-.education__item {
-}
-.education__item-title {
+  text-align: center;
 }
 
-/* Experience (utbildning.html) */
-.experience {
-}
-.experience__title {
-}
-.experience__text {
-}
-.experience__list {
-}
-.experience__item {
-}
-.experience__item-title {
-}
-
-/*kontaktsidan*/
+/* Kontakt */
 .contact {
   max-width: 800px;
   margin: 0 auto;
   padding: 20px;
 }
+
 .contact__title {
   text-align: center;
-  font-size: 36px;
-  margin-bottom: 30px;
 }
 
-.contact__section {
-  margin-bottom: 30px;
-}
-
-.contact__subtitle {
-  font-size: 24px;
-  margin-bottom: 20px;
-}
-
-.contact__text {
-  line-height: 1.6;
-}
-
-.contact__link {
-  color: darkblue;
-}
-
-/*kontaktformuläret*/
-
+/* Kontaktformuläret */
 .contact-form {
   background-color: white;
-  padding: 20px;
-  border: 1px solid lightgray;
+  border: 1px solid #1F3A5F;
   border-radius: 10px;
+  padding: 20px;
 }
 
 .contact-form__field {
   margin-bottom: 20px;
-}
-
-.contact-form__label {
-  display: inline-block;
-  margin-bottom: 5px;
-}
-
-.contact-form__group {
-}
-.contact-form__legend {
-}
-.contact-form__radio {
-}
-.contact-form__button {
 }
 
 .contact-form__input,
@@ -240,37 +195,35 @@ body {
 .contact-form__textarea {
   display: block;
   width: 100%;
-  box-sizing: border-box;
   padding: 10px;
-  border: 1px solid lightgray;
-  border-radius: 5px;
-  cursor: pointer;
-  font: inherit;
+}
+
+.contact-form__button {
+  background-color: #1F3A5F;
+  color: white;
+  border: none;
+  padding: 10px 20px;
 }
 
 .contact-form__button:hover {
-  background-color: skyblue;
+  background-color: #F2B33D;
+  color: #1F3A5F;
 }
 
-/* Confirmation (tack.php) */
+/* Tacksidan */
 .confirmation {
-}
-.confirmation__title {
-}
-.confirmation__text {
-}
-.confirmation__section {
-}
-.confirmation__subtitle {
-}
-.confirmation__link {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
 }
 
+/* Livsmål */
+.goals {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
 
-/* Goals (mal.html) */
-.goals {}
-.goals__title {}
-.goals__section {}
-.goals__subtitle {}
-.goals__list {}
-.goals__item {}
+.goals__title {
+  text-align: center;
+}
