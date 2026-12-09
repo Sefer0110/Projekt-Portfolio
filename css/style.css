@@ -235,13 +235,13 @@ h3 {
   text-align: center;
 }
 img   {
-  m ax-width: 100%;
+  max-width: 100%;
   height: auto;
   
   }
   .header__nav-list {
-    display flex;
-    flex-diraction: column;
+    display: flex;
+    flex-direction: column;
     gap:10px;
     }
 
