@@ -137,7 +137,7 @@ h3 {
 }
 .projects__grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: 1fr;
     gap: 20px;
 }
 .projects__item {
@@ -250,6 +250,9 @@ main {
 }
 
 @media (min-width: 768px) {
+  .projects__grid {
+    grid-template-columns: repeat(3, 1fr);
+}
     .header__nav-list {
         flex-direction: row;
         flex-wrap: wrap;
